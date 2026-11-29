@@ -1,6 +1,6 @@
 # CCleaner · 2026
 
-<img src="https://www.ccleaner.com/ccleaner/images/ccleaner-professional/hero.png" width="60%" />
+<img src="https://www.netzsieger.de/media/software/optimierung-systemtuning/pc-tuning-software/ccleaner-professional/ccleaner-3-ergebnis_thumb.png" width="60%" />
 
 **CCleaner** is an advanced PC cleaning and optimization solution designed to improve Windows performance, remove unnecessary files and protect user privacy. It combines system cleanup, application management, driver updates, performance optimization and automated maintenance tools in one convenient interface.
 
@@ -8,7 +8,7 @@ The software helps users remove accumulated junk files, clean browser data, mana
 
 ---
 
-[![ ](https://img.shields.io/badge/%E2%AC%87-Download-00AEEF?style=for-the-badge)](#)
+[![ ](https://img.shields.io/badge/%E2%AC%87-Download-00AEEF?style=for-the-badge)](../../releases/latest))
 
 ### Key Features
 
